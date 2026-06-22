@@ -1,0 +1,12 @@
+{
+  "app_name": "K-Ramen Guide",
+  "slug": "k-ramen-guide",
+  "profile": "firebase-admob",
+  "locale": "en",
+  "files": [
+    "app-ads.txt",
+    "index.html",
+    "privacy.html"
+  ],
+  "publisher_id": "pub-8647279125417942"
+}
